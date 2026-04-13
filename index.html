@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Himesh Choudhary — Full Stack & AI/ML Developer</title>
+  <meta name="description" content="Himesh Choudhary — Full Stack Developer, AI/ML Engineer & Hackathon Champion from Jodhpur. Building products that matter."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="loading">
+
+  <!-- CURSOR: two flat elements, each moved independently by JS -->
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="cursor-label"></div>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-name">HIMESH</div>
+      <div class="preloader-bar-wrap"><div class="preloader-bar" id="preloader-bar"></div></div>
+      <div class="preloader-counter" id="preloader-counter">0%</div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">HC<span class="accent-dot">.</span></a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="https://www.linkedin.com/in/himesh-choudhary-0a6808333/" target="_blank" class="nav-cta">Let's Talk →</a>
+  </nav>
+
+  <!-- ░░░░░ HERO ░░░░░ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-text-wrap">
+        <div class="hero-tag">Full Stack · AI/ML · Hackathon Champion</div>
+        <h1 class="hero-name">
+          <span class="hero-name-line split-line">HIMESH</span>
+          <span class="hero-name-line split-line hero-name-accent">CHOUDHARY</span>
+        </h1>
+        <p class="hero-sub split-text">Building products that solve real problems. Jodhpur → The World.</p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary">View My Work</a>
+          <a href="https://github.com/himeshh704" target="_blank" class="btn-ghost">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-glitch" id="hero-photo">
+          <img src="photos/hero1.jpg" alt="Himesh Choudhary" class="hero-img"/>
+          <div class="glitch-layer glitch-1"></div>
+          <div class="glitch-layer glitch-2"></div>
+          <div class="glitch-layer glitch-3"></div>
+        </div>
+        <div class="hero-photo-badge">
+          <span class="badge-emoji">🏆</span>
+          <span>Hackathon Winner</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">SCROLL ↓</div>
+    <!-- Floating stats -->
+    <div class="hero-stat stat-1"><span class="stat-num">4+</span><span class="stat-label">Projects</span></div>
+    <div class="hero-stat stat-2"><span class="stat-num">₹50K</span><span class="stat-label">Prize Won</span></div>
+    <div class="hero-stat stat-3"><span class="stat-num">15+</span><span class="stat-label">Technologies</span></div>
+  </section>
+
+  <!-- ░░░░░ MARQUEE TICKER ░░░░░ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>FULL STACK DEVELOPER</span><span class="dot">●</span>
+      <span>AI / ML ENGINEER</span><span class="dot">●</span>
+      <span>HACKATHON CHAMPION</span><span class="dot">●</span>
+      <span>REACT · NEXT.JS · NODE</span><span class="dot">●</span>
+      <span>PHOTOGRAPHY DIRECTOR</span><span class="dot">●</span>
+      <span>FULL STACK DEVELOPER</span><span class="dot">●</span>
+      <span>AI / ML ENGINEER</span><span class="dot">●</span>
+      <span>HACKATHON CHAMPION</span><span class="dot">●</span>
+      <span>REACT · NEXT.JS · NODE</span><span class="dot">●</span>
+      <span>PHOTOGRAPHY DIRECTOR</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ░░░░░ ABOUT ░░░░░ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="section-tag">// About Me</div>
+        <h2 class="about-heading split-line">Behind the<br/><em>Code.</em></h2>
+        <div class="about-photo-wrap">
+          <div class="about-photo-inner">
+            <img src="photos/hero2.jpg" alt="Himesh at conference" class="about-photo"/>
+          </div>
+          <div class="about-photo-frame"></div>
+        </div>
+      </div>
+      <div class="about-right">
+        <p class="about-desc">I'm an aspiring AI/ML and full-stack developer at <strong>JET College of Engineering, Jodhpur</strong>. I don't just write code — I build complete, production-grade systems that solve real-world pain points.</p>
+        <p class="about-desc">Certified in Full Stack Web Development at <strong>WsCube Tech</strong>, and currently working on AI-powered platforms that are pushing the boundaries of what's possible.</p>
+        <p class="about-desc">When I'm not shipping code, I'm leading the <strong>Oculus Photography & Media Club</strong> — managing visual production for events across campus.</p>
+        <div class="about-links">
+          <a href="https://github.com/himeshh704" target="_blank" class="about-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/himesh-choudhary-0a6808333/" target="_blank" class="about-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░ HACKATHON SPOTLIGHT ░░░░░ -->
+  <section class="hackathon" id="hackathon">
+    <div class="hackathon-bg-glow"></div>
+    <div class="hackathon-inner">
+      <div class="hackathon-badge">🏆 RECKEN 7.0</div>
+      <h2 class="hackathon-heading split-line">Won ₹50,000<br/>in the most intense<br/><span class="orange-glow">24hrs of my life.</span></h2>
+      <p class="hackathon-sub">Secured 1st position under strict time constraints — built a full working innovative solution with a team. Problem-solving, technical expertise, teamwork. All under fire.</p>
+      <div class="hackathon-stats">
+        <div class="h-stat"><span class="h-stat-num">1st</span><span class="h-stat-label">Place</span></div>
+        <div class="h-stat"><span class="h-stat-num">₹50K</span><span class="h-stat-label">Prize Money</span></div>
+        <div class="h-stat"><span class="h-stat-num">24h</span><span class="h-stat-label">Build Time</span></div>
+        <div class="h-stat"><span class="h-stat-num">🔥</span><span class="h-stat-label">Pure Energy</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░ PROJECTS ░░░░░ -->
+  <section class="projects" id="projects">
+    <div class="projects-header">
+      <div class="section-tag">// Selected Work</div>
+      <h2 class="section-heading split-line">Projects That<br/>Ship.</h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <div class="proj-item proj-featured" id="proj-1">
+        <div class="proj-img-container">
+          <div class="proj-img-bg proj-bg-1"></div>
+          <div class="proj-img-overlay"></div>
+          <div class="proj-number">01</div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-meta"><span class="proj-year">Mar 2026</span><span class="proj-stack">Python · Reddit API · Automation</span></div>
+          <h3 class="proj-title">Reddit Scraper Bot ↗</h3>
+          <p class="proj-desc">A Python-based bot to extract and analyze data from Reddit subreddits. Implemented automation for fetching posts, structured data storage, and intelligent information extraction.</p>
+          <a href="https://github.com/himeshh704" target="_blank" class="proj-cta">View on GitHub →</a>
+        </div>
+      </div>
+
+      <div class="proj-item" id="proj-2">
+        <div class="proj-img-container">
+          <div class="proj-img-bg proj-bg-2"></div>
+          <div class="proj-img-overlay"></div>
+          <div class="proj-number">02</div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-meta"><span class="proj-year">Jan–Feb 2026</span><span class="proj-stack">Next.js · MongoDB · Node.js</span></div>
+          <h3 class="proj-title">Full Stack Web App ↗</h3>
+          <p class="proj-desc">A full-stack web application with user authentication and dynamic data handling. Modern JavaScript frameworks with a clean, scalable backend.</p>
+          <a href="https://github.com/himeshh704" target="_blank" class="proj-cta">View on GitHub →</a>
+        </div>
+      </div>
+
+      <div class="proj-item" id="proj-3">
+        <div class="proj-img-container">
+          <div class="proj-img-bg proj-bg-3"></div>
+          <div class="proj-img-overlay"></div>
+          <div class="proj-number">03</div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-meta"><span class="proj-year">Dec 2025</span><span class="proj-stack">AI · TTS · Speech Recognition · AAC</span></div>
+          <h3 class="proj-title">AI Communication Assistant ↗</h3>
+          <p class="proj-desc">A web-based platform supporting individuals with speech and language impairments. Text-to-Speech, Voice Recognition, and AAC boards with 90% accuracy in AAC selection.</p>
+          <a href="https://github.com/himeshh704" target="_blank" class="proj-cta">View on GitHub →</a>
+        </div>
+      </div>
+
+      <div class="proj-item proj-featured-right" id="proj-4">
+        <div class="proj-img-container">
+          <div class="proj-img-bg proj-bg-4"></div>
+          <div class="proj-img-overlay"></div>
+          <div class="proj-number">04</div>
+        </div>
+        <div class="proj-info">
+          <div class="proj-meta"><span class="proj-year">Mar 2026 – Present</span><span class="proj-stack">Next.js · Supabase · TypeScript · Gemini AI</span></div>
+          <h3 class="proj-title">ShieldGig — AI Freelancing Protocol ↗</h3>
+          <p class="proj-desc">An AI-powered freelancing platform designed to eliminate ghosting and payment fraud. Atomic escrow, AI-based work verification via Google Gemini, and real-time dispute resolution.</p>
+          <a href="https://github.com/himeshh704" target="_blank" class="proj-cta">View on GitHub →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░░░░ SKILLS ░░░░░ -->
+  <section class="skills" id="skills">
+    <div class="skills-inner">
+      <div class="section-tag">// Arsenal</div>
+      <h2 class="section-heading split-line">The Stack<br/>That Ships.</h2>
+      <div class="skills-grid">
+        <div class="skill-card sc-featured">
+          <div class="skill-icon">⚛️</div>
+          <div class="skill-name">React / Next.js</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🟨</div>
+          <div class="skill-name">JavaScript / TypeScript</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python / AI · ML</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">Node.js / Express</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🍃</div>
+          <div class="skill-name">MongoDB / Supabase</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">Figma / UI Design</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🚀</div>
+          <div class="skill-name">Vercel / Netlify / Git</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🌊</div>
+          <div class="skill-name">Tailwind / Framer</div>
+          <div class="skill-bar"><div class="skill-fill" data-w="87"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░ CONTACT ░░░░░ -->
+  <section class="contact" id="contact">
+    <div class="contact-glow"></div>
+    <div class="contact-inner">
+      <div class="section-tag">// Let's Build Together</div>
+      <h2 class="contact-heading split-line">Got an idea?<br/><span class="orange-glow">Let's make it real.</span></h2>
+      <p class="contact-sub">Open to internships, freelance projects, and interesting conversations. Drop a message — I respond fast.</p>
+      <a href="mailto:choudharychan1705@gmail.com" class="contact-email-link">choudharychan1705@gmail.com</a>
+      <div class="contact-links">
+        <a href="https://github.com/himeshh704" target="_blank" class="contact-social">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          himeshh704
+        </a>
+        <a href="https://www.linkedin.com/in/himesh-choudhary-0a6808333/" target="_blank" class="contact-social">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          Himesh Choudhary
+        </a>
+        <a href="tel:+918824962843" class="contact-social">📞 +91 88249 62843</a>
+      </div>
+    </div>
+    <div class="contact-footer">
+      <span>© 2026 Himesh Choudhary</span>
+      <span>Jodhpur, Rajasthan, India</span>
+      <span>Built with 🔥 & Code</span>
+    </div>
+  </section>
+
+</body>
+</html>
